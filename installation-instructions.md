@@ -14,15 +14,15 @@
 
     ``` r
     library(remotes) 
-    install_url("https://gitlab.oceantrack.org/GreatLakes/glatos/-/archive/master/glatos-master.zip",
-              build_opts = c("--no-resave-data", "--no-manual"))
+    install_github('ocean-tracking-network/glatos')
+
   
     ```
 
 - Note that v0.2.0 and later are _**not compatible**_ with the previous version (v. 0.1.3). For the previous version (v0.1.3):
 
     ``` r   
-    install_url("https://gitlab.oceantrack.org/GreatLakes/glatos/-/archive/v0.1.3/glatos-master.zip")
+    install_url("https://github.com/ocean-tracking-network/glatos/archive/refs/tags/v0.1.3.zip")
     ```  
 
 <a name="footnote1">1</a>: v0.2.x ('three-meat-pizza') is the companion to the **GLATOS R Workshop Manual V 2.0** (March 1, 2018, Ann Arbor, Michigan).
