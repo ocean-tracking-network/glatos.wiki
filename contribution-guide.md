@@ -11,12 +11,12 @@ For folks who have code in-hand or updates, follow this step-by-step guide to co
 ## Method 1: The R Package Developer Method:
 ### Clone this repository and branch off of the current development branch of `glatos`
 
-Preamble: If you've never set up an SSH keypair on GitLab before, follow [these instructions](https://gitlab.oceantrack.org/help/ssh/README) before getting started with this method.
+Preamble: If you've never set up an SSH keypair on GitHub before, follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) before getting started with this method.
 
 Clone the `glatos` repository onto your local machine. On the command line, you would CD to a working directory, then do:
 
 ```
-git clone git@gitlab.oceantrack.org:GreatLakes/glatos.git
+git clone git@github.com:ocean-tracking-network/glatos.git
 cd glatos
 git fetch
 git checkout -b dev origin/dev
@@ -32,7 +32,7 @@ git checkout -b myfeature
 
 This creates a fresh branch for you to work in locally, based on the main `dev` branch for ease of re-integration with the glatos codebase. You should name it something sufficiently descriptive of what you're trying to add. Here in your *feature branch* you can add and rewrite anything that needs rewriting to support your feature's seamless inclusion in the package. If possible, your features should be self-contained. The less of glatos' existing codebase you change, the easier it'll be to merge back in and release to the group.
 
-Once you've committed your `myfeature` branch and have it in a state you want to share, push it back up to the GitLab server with:
+Once you've committed your `myfeature` branch and have it in a state you want to share, push it back up to GitHub with:
 
 ```
 git push -u origin myfeature
@@ -40,7 +40,7 @@ git push -u origin myfeature
 
 You can push to your feature branch as many times as you like, this way you and another developer can collaborate on the feature, or just when you've reached a point that you feel you're ready to come back into the main package.
 
-Finally, alert the package maintainers (@chrisholbrook , @trbinder , @thayden , @frank.smith , @jdpye) that your feature's ready for integration with `dev` by issuing a [Merge Request](https://gitlab.oceantrack.org/GreatLakes/glatos/merge_requests) for `myfeature` into `dev`. GitLab will run the reports on what you've changed and how it affects the current state of the `dev` branch, even if the `dev` branch has changed since you last checked!
+Finally, alert the package maintainers (@chrisholbrook , @trbinder , @thayden , @frank.smith , @jdpye) that your feature's ready for integration with `dev` by issuing a [Pull Request](https://github.com/ocean-tracking-network/glatos/pulls) for `myfeature` into `dev`. GitHub will run the reports on what you've changed and how it affects the current state of the `dev` branch, even if the `dev` branch has changed since you last checked!
 
  Responsibility for making sure your branch won't break everything now falls to the package maintainers. They'll merge in your feature if it's in good working order and it will be further tested and then eventually merged into the `master` branch, from which all the end-users of the `glatos` package run code.
 
@@ -50,7 +50,7 @@ Finally, alert the package maintainers (@chrisholbrook , @trbinder , @thayden , 
 
 ## Method 2: The 'Wishing Well' Method
 
-If all that sounded quite complicated, and you'd like to see a feature added to the package, but can only describe it in plain English and not in a sweet, sweet .R file full of declarative statements and function calls, then create an [Issue](https://gitlab.oceantrack.org/GreatLakes/glatos/issues), describe what you'd like to see in the new feature, and assign it the Feature Request label. From there, any member of the community could pounce on your idea, assign it to themselves, write and commit it and claim ~~all~~ an appropriate amount of the credit. 
+If all that sounded quite complicated, and you'd like to see a feature added to the package, but can only describe it in plain English and not in a sweet, sweet .R file full of declarative statements and function calls, then create an [Issue](https://github.com/ocean-tracking-network/glatos/issues), describe what you'd like to see in the new feature, and assign it the Feature Request label. From there, any member of the community could pounce on your idea, assign it to themselves, write and commit it and claim ~~all~~ an appropriate amount of the credit. 
 
 
 In either contribution paradigm, providing supporting literature for the analysis methods you propose should be prioritized. Everyone likes to see their name in a references list, and collaborative analysis packages can be a great way to get some sunshine on that analysis method you really like.
