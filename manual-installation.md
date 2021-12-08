@@ -1,9 +1,9 @@
 # Alternative installation instructions 
 
-### * use this method when 'install_url' gives 'timeout' error
+### * use this method when 'install_url' or 'install_github' gives 'timeout' error
 
 1. **Download the source code for the latest stable version of the glatos R package from the URL below:**
-https://gitlab.oceantrack.org/GreatLakes/glatos/repository/master/archive.zip
+https://github.com/ocean-tracking-network/glatos/archive/refs/heads/main.zip
 
      1a. **Extract (unzip) the contents of the zip archive.** For convenience, you might shorten the folder name (e.g, from *'glatos-master-0bf...'* to *'glatos'*). 
 
