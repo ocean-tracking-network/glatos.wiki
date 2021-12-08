@@ -4,7 +4,7 @@ You may have a feature or function that you'd like to contribute to the package.
  
 For folks who have code in-hand or updates, follow this step-by-step guide to contributing the code for your feature directly via Git. This model of contributing to a Git project is rationalized [here](http://nvie.com/posts/a-successful-git-branching-model/). To get an idea of *why* we suggest doing things this way, that link will hopefully provide good insight. The two core principles that we'll borrow are that:
 
-> We consider `origin/master` to be the main branch where the source code of HEAD always reflects a production-ready state. Stable releases will flow to here from `origin/dev`.
+> We consider `origin/main` to be the main branch where the source code of HEAD always reflects a production-ready state. Stable releases will flow to here from `origin/dev`.
 
 > We consider `origin/dev` to be the main branch where the source code of HEAD always reflects a state with the latest delivered development changes for the next release. Tested and approved features and functions will be integrated into this by the package maintainers.
 
@@ -42,7 +42,7 @@ You can push to your feature branch as many times as you like, this way you and 
 
 Finally, alert the package maintainers (@chrisholbrook , @trbinder , @thayden , @frank.smith , @jdpye) that your feature's ready for integration with `dev` by issuing a [Pull Request](https://github.com/ocean-tracking-network/glatos/pulls) for `myfeature` into `dev`. GitHub will run the reports on what you've changed and how it affects the current state of the `dev` branch, even if the `dev` branch has changed since you last checked!
 
- Responsibility for making sure your branch won't break everything now falls to the package maintainers. They'll merge in your feature if it's in good working order and it will be further tested and then eventually merged into the `master` branch, from which all the end-users of the `glatos` package run code.
+ Responsibility for making sure your branch won't break everything now falls to the package maintainers. They'll merge in your feature if it's in good working order and it will be further tested and then eventually merged into the `main` branch, from which all the end-users of the `glatos` package run code.
 
  In the near future, testing will be an important part of contributing code to the package. Any tests that you can write to verify the integrity of your feature will be included as part of the build procedure for releasing official versions of `glatos`. Add them in a subfolder called `tests\myfeature` where myfeature is the name of your feature. For testing, the R package [testthat](https://cran.r-project.org/web/packages/testthat/testthat.pdf) is a good starting point.
 
@@ -58,7 +58,7 @@ In either contribution paradigm, providing supporting literature for the analysi
 
 ## Code Review and Style
 
-The maintainers might point out a few changes that should be made to your feature branch before they can accept it in `dev`. Some of this stuff might be style, some might be substance. Make and push (or refute) the recommended changes and issue a new merge request. Polishing up features for the `dev` and `master` branches will be mostly left to the contributors/programmers. 
+The maintainers might point out a few changes that should be made to your feature branch before they can accept it in `dev`. Some of this stuff might be style, some might be substance. Make and push (or refute) the recommended changes and issue a new merge request. Polishing up features for the `dev` and `main` branches will be mostly left to the contributors/programmers. 
 
 A line-length of 100 characters is going to be loosely enforced to make things optimally readable on older displays/terminals. Other style tips will hopefully find their way into a guide that we link from here.
 
