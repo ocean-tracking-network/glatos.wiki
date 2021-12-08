@@ -10,7 +10,7 @@
 
 #### - Then, use the *remotes* function *install_url* to install the package and it's dependencies
 
-- For the latest release version (0.4.x<sup>[1](#footnote1)</sup>; aka "chicken-and-waffles"):
+- For the latest release version (0.5.1<sup>[1](#footnote1)</sup>; aka "chicken-and-waffles"):
 
     ``` r
     library(remotes) 
