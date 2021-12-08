@@ -6,4 +6,4 @@
 
 * [R Resources](resources)
 
-* [Past R workshops and manuals](Past r workshops and manuals)
+* [Past R workshops and manuals](Past-R-workshops-and-manuals)
