@@ -37,7 +37,7 @@
   package ‘glatos’ is not available (for R version 3.5.2)**
 What version of R is compatible with glatos?_
 
-      The glatos package is compatible with all versions of R > 3.2.0. This message is deceiving because what it really means is that there is no package called "glatos" on CRAN. Follow the instructions above to install the package from the source repository on OTN GitLab.
+      The glatos package is compatible with all versions of R > 3.2.0. This message is deceiving because what it really means is that there is no package called "glatos" on CRAN. Follow the instructions above to install the package from the source repository on OTN GitHub.
 
 2. _I get the following error when I follow instructions above:
 **Installation failed: Timeout was reached: Connection timed out after 10000 milliseconds**
