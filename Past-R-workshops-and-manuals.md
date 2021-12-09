@@ -12,7 +12,7 @@ The updated version of the GLATOS R workshop manual (version 2.0) is available [
     - Binder, T.R., Hayden, T.A., and C. M. Holbrook. 2018. An Introduction to R for Analyzing
 Acoustic Telemetry Data. Version 2.0. 115 pp.  
 - glatos R package version 0.2.x
-    - To install, see instructions [here] (https://github.com/ocean-tracking-network/glatos/wiki/installation-instructions). 
+    - To install, see instructions [here](https://github.com/ocean-tracking-network/glatos/wiki/installation-instructions). 
 
 #### 2017-03-02 - Ann Arbor, Michigan
 - 7th Annual GLATOS Coordination Meeting
@@ -21,4 +21,4 @@ Acoustic Telemetry Data. Version 2.0. 115 pp.
     - Binder, T.R., Hayden, T.A., and C. M. Holbrook. 2017. An Introduction to R for Analyzing
 Acoustic Telemetry Data. Version 1.0. 149 pp.  
 - glatos R package version 0.1.3
-    - To install, see instructions [here] (https://github.com/ocean-tracking-network/glatos/wiki/installation-instructions). 
+    - To install, see instructions [here](https://github.com/ocean-tracking-network/glatos/wiki/installation-instructions). 
