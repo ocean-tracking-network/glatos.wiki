@@ -7,7 +7,7 @@ https://github.com/ocean-tracking-network/glatos/archive/refs/heads/main.zip
 
      1a. **Extract (unzip) the contents of the zip archive.** For convenience, you might shorten the folder name (e.g, from *'glatos-master-0bf...'* to *'glatos'*). 
 
-     1b. **Copy the path to the unzipped folder** (e.g., *'C:/Downloads/glatos'*). Remember to replace any "\" in the path to "\\\" or "/" when you paste it into R). 
+     1b. **Copy the path to the unzipped folder** (e.g., *'C:/Downloads/glatos'*). Remember to replace any "\\" in the path to "\\\\" or "/" when you paste it into R). 
 
 4. **Use the devtools function _install_.** 
     
