@@ -23,10 +23,10 @@
     browseVignettes("glatos")
     ```
 
-- Note that v0.2.0 and later are _**not compatible**_ with the previous version (v. 0.1.3). For the previous version (v0.1.3):
+- Note that v0.2.0 and later are _**not compatible**_ with the previous version (v. 0.1.3). For this **very early** version (v0.1.3):
 
     ``` r   
-    ~~install_url("https://github.com/ocean-tracking-network/glatos/archive/refs/tags/v0.1.3.zip")~~
+    # install_url("https://github.com/ocean-tracking-network/glatos/archive/refs/tags/v0.1.3.zip")
     ```  
 
 <a name="footnote1">1</a>: v0.2.x ('three-meat-pizza') is the companion to the **GLATOS R Workshop Manual V 2.0** (March 1, 2018, Ann Arbor, Michigan).
