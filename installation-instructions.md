@@ -13,8 +13,8 @@
 - For the latest release version (0.7.0<sup>[1](#footnote1)</sup>; aka "sour-peaches"):
 
     ``` r
-    library(remotes) 
-    remotes::install_github('ocean-tracking-network/glatos', build_vignettes = TRUE)
+    library(remotes) # for install_github
+    install_github('ocean-tracking-network/glatos', build_vignettes = TRUE)
     ```
 
     To access vignettes:
