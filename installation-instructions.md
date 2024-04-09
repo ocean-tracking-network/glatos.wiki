@@ -10,7 +10,7 @@
 
 #### - Then, use the *remotes* function *install_github* to install the package and it's dependencies
 
-- For the latest release version (0.7.2<sup>[1](#footnote1)</sup>; aka "sour-peaches"):
+- For the latest release version (0.7.3<sup>[1](#footnote1)</sup>; aka "sour-peaches"):
 
     ``` r
     library(remotes) # for install_github
