@@ -10,7 +10,7 @@
 
 #### - Then, use the *remotes* function *install_github* to install the package and it's dependencies
 
-- For the latest release version (0.7.3<sup>[1](#footnote1)</sup>; aka "sour-peaches"):
+- For the latest release version (0.8.0<sup>[1](#footnote1)</sup>; aka "very-refreshing-lemonade"):
 
     ``` r
     library(remotes) # for install_github
@@ -21,6 +21,13 @@
  
     ``` r
     browseVignettes("glatos")
+    ```
+
+- For the previous release version (0.7.3; aka "sour-peaches"):
+
+    ``` r
+    library(remotes) # for install_github
+    install_github('ocean-tracking-network/glatos', ref = "v0.7.3", build_vignettes = TRUE)
     ```
 
 - Note that v0.2.0 and later are _**not compatible**_ with the previous version (v. 0.1.3). For this **very early** version (v0.1.3):
