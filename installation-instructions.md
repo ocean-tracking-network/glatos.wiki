@@ -23,11 +23,11 @@
     browseVignettes("glatos")
     ```
 
-- For the previous release version (0.8.0; aka "very-refreshing-lemonade"):
+- For the previous release version (0.8.1; aka "very-refreshing-lemonade"):
 
     ``` r
     library(remotes) # for install_github
-    install_github('ocean-tracking-network/glatos', ref = "v0.8.0", build_vignettes = TRUE)
+    install_github('ocean-tracking-network/glatos', ref = "v0.8.1", build_vignettes = TRUE)
     ```
 
 - Note that v0.2.0 and later are _**not compatible**_ with the previous version (v. 0.1.3). For this **very early** version (v0.1.3):
