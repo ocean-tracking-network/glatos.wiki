@@ -10,7 +10,7 @@
 
 #### - Then, use the *remotes* function *install_github* to install the package and it's dependencies
 
-- For the latest release version (0.9.2<sup>[1](#footnote1)</sup>; aka "pretty-fragrant-rye"):
+- For the latest release version (0.9.3<sup>[1](#footnote1)</sup>; aka "pretty-fragrant-rye"):
 
     ``` r
     library(remotes) # for install_github
