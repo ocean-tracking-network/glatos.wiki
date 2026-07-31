@@ -1,33 +1,28 @@
 # Installation instructions for the R package *glatos*
 
 
-#### - First, install the R package *remotes* (if you haven't already)
+#### - First, install the R package *pak* (if you haven't already)
 
    ``` r
-   install.packages("remotes")
+   install.packages("pak")
    ```
 
 
-#### - Then, use the *remotes* function *install_github* to install the package and it's dependencies
+#### - Then, use the *pak* function *pak* to install the package and it's dependencies
 
 - For the latest release version (0.9.8<sup>[1](#footnote1)</sup>; aka "pretty-fragrant-rye"):
 
     ``` r
-    library(remotes) # for install_github
-    install_github('ocean-tracking-network/glatos', build_vignettes = TRUE)
+    library(pak) # for install_github
+    pak('ocean-tracking-network/glatos')
     ```
 
-    To access vignettes:
  
-    ``` r
-    browseVignettes("glatos")
-    ```
-
 - For the previous release version (0.8.1; aka "very-refreshing-lemonade"):
 
     ``` r
-    library(remotes) # for install_github
-    install_github('ocean-tracking-network/glatos', ref = "v0.8.1", build_vignettes = TRUE)
+    library(pak)
+    pkg_install('ocean-tracking-network/glatos@v0.8.1')
     ```
 
 - Note that v0.2.0 and later are _**not compatible**_ with the previous version (v. 0.1.3). For this **very early** version (v0.1.3):
