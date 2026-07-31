@@ -8,7 +8,7 @@
    ```
 
 
-#### - Then, use the *pak* function *pak* to install the package and it's dependencies
+#### - Then, use the *pak* package function *pak* to install the package and it's dependencies
 
 - For the latest release version (0.9.8<sup>[1](#footnote1)</sup>; aka "pretty-fragrant-rye"):
 
